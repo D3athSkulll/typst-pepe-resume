@@ -5,19 +5,11 @@ A dense, single-column resume template for [Typst](https://typst.app), filled fr
 - `sde`: a one-page software engineering resume
 - `cv`: the full version, with a summary, every school, and projects grouped by type
 
-![One-page layout](thumbnail.png)
+![One-page resume with sections for highlights, education, experience, open source, projects, achievements, positions and skills](docs/sde.png)
 
 ## Start
 
-Until the package is on Typst Universe, clone it into Typst's package folder:
-
-| System | Folder |
-|---|---|
-| Windows | `%APPDATA%\typst\packages\preview\pepe-resume\0.1.0` |
-| Linux | `~/.local/share/typst/packages/preview/pepe-resume/0.1.0` |
-| macOS | `~/Library/Application Support/typst/packages/preview/pepe-resume/0.1.0` |
-
-Then create a resume and compile it:
+In the Typst web app, choose "Start from template" and search for `pepe-resume`. On the command line:
 
 ```sh
 typst init @preview/pepe-resume:0.1.0 my-resume
@@ -35,7 +27,7 @@ The new folder has the same resume written in three ways. Keep the one you like.
 
 ## JSON
 
-```typ
+```typ no-run
 #import "@preview/pepe-resume:0.1.0": cv, sde
 #sde(json("resume.json"))
 ```
@@ -89,7 +81,7 @@ Everything else is printed as written, so `C#`, `$5` and `x86_64` need no escapi
 
 Nothing has to be deleted to be left out:
 
-```typ
+```typ no-run
 #cv(json("resume.json"), hide: ("summary", "highlights.title", "projects.tech"))
 ```
 
@@ -109,13 +101,13 @@ Nothing has to be deleted to be left out:
 
 Pass them to `sde` or `cv`:
 
-```typ
+```typ no-run
 #sde(json("resume.json"), accent: rgb("#7a1f1f"), text-size: 9pt, max-entries: (projects: 3))
 ```
 
 or keep them in a second JSON file, with lengths and colors as strings:
 
-```typ
+```typ no-run
 #sde(json("resume.json"), ..json("settings.json"))
 ```
 
@@ -174,7 +166,11 @@ Gaps are added to the normal line distance, which is why many are negative. To f
 - `section(heading: false)` hides the title and line. `visible: false` hides a whole `section`, `entry` or `school`.
 - The other parts are `school`, `highlights`, `bullets`, `skills` and `rich`. [`template/inline.typ`](template/inline.typ) shows most of them.
 
+![The same resume with icon links, in the inline style](docs/icons.png)
+
 ## Development
+
+To use a copy from Git, clone it into Typst's package folder as `preview/pepe-resume/0.1.0`. `typst info` prints that folder as "Package path".
 
 ```sh
 typst compile --root . tests/features.typ   # fails if a check does not hold
@@ -184,4 +180,4 @@ typst compile --root . tests/features.typ   # fails if a check does not hold
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). The files in `template/`, which become your own resume, are under [MIT-0](LICENSE-MIT-0): use and change them without keeping any notice.

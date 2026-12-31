@@ -1,7 +1,7 @@
 // Data + renderer: content in one Typst value, printed by the last line.
 #import "@preview/pepe-resume:0.1.0": cv, sde
 
-#let resume_data = (
+#let resume-data = (
   name: "Alex Morgan",
   contact: (
     (label: "+1 555 010 0199", href: "tel:+15550100199"),
@@ -84,4 +84,4 @@
   ),
 )
 
-#sde(resume_data, link-style: "labels")
+#sde(resume-data, link-style: "labels")
