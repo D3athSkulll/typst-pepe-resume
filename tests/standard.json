@@ -1,0 +1,13 @@
+{
+  "basics": {
+    "name": "Jo Standard", "label": "Programmer", "email": "jo@example.com", "phone": "(555) 010-0100", "url": "https://www.example.com/",
+    "summary": "A file in the jsonresume.org format.",
+    "profiles": [{"network": "GitHub", "username": "jo", "url": "https://github.com/jo"}, {"network": "Mastodon", "username": "jo"}]
+  },
+  "work": [{"name": "Acme", "position": "Engineer", "url": "https://example.com", "startDate": "2024-02-01", "endDate": "2025-03-31", "summary": "Worked on C# & F#.", "highlights": ["Did *one* thing."]}],
+  "education": [{"institution": "Example University", "area": "Physics", "studyType": "BSc", "startDate": "2020", "endDate": "2023", "score": "4.0"}],
+  "projects": [{"name": "Thing", "description": "A thing", "highlights": ["Built it."], "keywords": ["Go"], "url": "https://example.com/thing", "startDate": "2023-01"}],
+  "awards": [{"title": "Prize", "awarder": "Org", "date": "2024-01-01", "summary": "For work"}],
+  "volunteer": [{"organization": "Club", "position": "Lead", "url": "https://example.com/club", "highlights": ["Ran it."]}],
+  "skills": [{"name": "Web", "level": "Master", "keywords": ["HTML", "CSS"]}]
+}

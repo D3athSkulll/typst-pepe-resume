@@ -1,0 +1,5 @@
+# Real resumes stay out of the repository
+/personal/
+*.pdf
+.DS_Store
+Thumbs.db

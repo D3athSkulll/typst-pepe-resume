@@ -1,0 +1,16 @@
+[package]
+name = "pepe-resume"
+version = "0.1.0"
+compiler = "0.14.0"
+entrypoint = "lib.typ"
+authors = ["Shivam Deolankar <https://github.com/D3athSkulll>"]
+license = "MIT"
+description = "Dense, single-column CV and one-page software engineering resume, filled from JSON."
+keywords = ["resume", "cv", "json", "json-resume", "software engineer", "sde"]
+categories = ["cv"]
+exclude = ["tests", "thumbnail.png"]
+
+[template]
+path = "template"
+entrypoint = "main.typ"
+thumbnail = "thumbnail.png"
