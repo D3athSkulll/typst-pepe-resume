@@ -99,7 +99,9 @@ Nothing has to be deleted to be left out:
 
 ## Settings
 
-Pass them to `sde` or `cv`:
+`settings.typ` in a new project is the control panel: every size, gap and color with a comment, shared by all three styles. Change `text-size: 9.6pt` there and the whole resume follows.
+
+Settings can also be passed to `sde` or `cv` directly:
 
 ```typ no-run
 #sde(json("resume.json"), accent: rgb("#7a1f1f"), text-size: 9pt, max-entries: (projects: 3))
@@ -168,6 +170,10 @@ Gaps are added to the normal line distance, which is why many are negative. To f
 
 ![The same resume with icon links, in the inline style](docs/icons.png)
 
+## LaTeX
+
+The same two layouts as LaTeX, for Overleaf or a LaTeX installation: [`latex/sde.tex`](latex/sde.tex) and [`latex/cv.tex`](latex/cv.tex). Each is one file that works with pdfLaTeX, XeLaTeX and LuaLaTeX, with its own control panels for font sizes and spacing at the top. They do not read the JSON file. They were exported by [PepeResume](https://github.com/D3athSkulll/PepeResume).
+
 ## Development
 
 To use a copy from Git, clone it into Typst's package folder as `preview/pepe-resume/0.1.0`. `typst info` prints that folder as "Package path".
@@ -180,4 +186,4 @@ typst compile --root . tests/features.typ   # fails if a check does not hold
 
 ## License
 
-[MIT](LICENSE). The files in `template/`, which become your own resume, are under [MIT-0](LICENSE-MIT-0): use and change them without keeping any notice.
+[MIT](LICENSE). The files in `template/` and `latex/`, which become your own resume, are under [MIT-0](LICENSE-MIT-0): use and change them without keeping any notice.

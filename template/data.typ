@@ -1,5 +1,6 @@
 // Data + renderer: content in one Typst value, printed by the last line.
 #import "@preview/pepe-resume:0.1.0": cv, sde
+#import "settings.typ": settings // sizes, spacing, colors and links
 
 #let resume-data = (
   name: "Alex Morgan",
@@ -84,4 +85,4 @@
   ),
 )
 
-#sde(resume-data, link-style: "labels")
+#sde(resume-data, ..settings)

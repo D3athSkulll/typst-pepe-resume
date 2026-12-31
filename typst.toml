@@ -9,7 +9,7 @@ description = "One-page software resume and full CV, filled from JSON."
 repository = "https://github.com/D3athSkulll/typst-pepe-resume"
 keywords = ["resume", "cv", "json", "json-resume", "software engineer", "sde"]
 categories = ["cv"]
-exclude = ["/docs", "/tests", "/resume.schema.json"]
+exclude = ["/docs", "/latex", "/tests", "/resume.schema.json"]
 
 [template]
 path = "template"

@@ -1,11 +1,10 @@
 // Inline: every section is written where it is printed, top to bottom.
 #import "@preview/pepe-resume:0.1.0": kit
+#import "settings.typ": settings // sizes, spacing, colors and links
 
-// All settings go here. The names on the left are used below:
+// The parts used below:
 // `to("url")[words]` is a link anywhere in text, `links(("url", "label"))` one after a line.
-#let (setup, header, section, entry, school, highlights, skills, to, links) = kit(
-  link-style: "labels", // or "icons"
-)
+#let (setup, header, section, entry, school, highlights, skills, to, links) = kit(..settings)
 #show: setup.with(name: "Alex Morgan")
 
 #header("Alex Morgan", contact: (
